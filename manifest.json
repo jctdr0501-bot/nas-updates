@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "versionCode": 23,
-  "file": "pkg-4bf932f407860e43.enc",
-  "sha256": "4bf932f407860e43f2505d54e8a0e216ac4f9000d2a25a138a5d4ab0d7a0f220",
+  "version": "1.4.1",
+  "versionCode": 24,
+  "file": "pkg-20d1d02239b5acbc.enc",
+  "sha256": "20d1d02239b5acbc73361678ba5b3d096b34c64a7beb30920e7644dc177969b4",
   "size": 8313720,
-  "iv": "+jtuH1fduvrd/c7h",
-  "key": "5UNSZ0mEmMf81EHJKL1UJrx9NrqRwR7lCAm+R28iddI=",
-  "notes": "���������������������������������������������������������������������������������������������������������������������",
-  "signature": "MEUCIQD/ieEuqkfCvB/KvVUAqC/zsEz0XKY9r5mFAkBeRbcO7AIgDZf5ejFyBECpomIWLB2U0Np3v+PN1/Aw7cb9fEHyHUc="
+  "iv": "QNJdmbMF4+8r9aaZ",
+  "key": "GC3vcVPUZk4MnEztl6Nl+ozEIXGQtq4JUAAEi0wTeYg=",
+  "notes": "修播放閃退：點影片後很快離開播放器，背景探測讀到已關閉代理而閃退，已加防護。播放/預緩存/DLNA 未動",
+  "signature": "MEUCIQDz1oNFVrIakl9Xm1WSJewTkwsgc4Sjj3S26mgCMgpCFQIgEcA3mhmw7zdvG79kjo/c2AI4pAcKIkHCVf46XBOK5Ik="
 }
