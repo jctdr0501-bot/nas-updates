@@ -1,11 +1,11 @@
 {
-  "version": "1.4.1",
-  "versionCode": 24,
-  "file": "pkg-20d1d02239b5acbc.enc",
-  "sha256": "20d1d02239b5acbc73361678ba5b3d096b34c64a7beb30920e7644dc177969b4",
-  "size": 8313720,
-  "iv": "QNJdmbMF4+8r9aaZ",
-  "key": "GC3vcVPUZk4MnEztl6Nl+ozEIXGQtq4JUAAEi0wTeYg=",
-  "notes": "修播放閃退：點影片後很快離開播放器，背景探測讀到已關閉代理而閃退，已加防護。播放/預緩存/DLNA 未動",
-  "signature": "MEUCIQDz1oNFVrIakl9Xm1WSJewTkwsgc4Sjj3S26mgCMgpCFQIgEcA3mhmw7zdvG79kjo/c2AI4pAcKIkHCVf46XBOK5Ik="
+  "version": "1.4.2",
+  "versionCode": 25,
+  "file": "pkg-93fb3484a8f48c3b.enc",
+  "sha256": "93fb3484a8f48c3bc1a36e2fe0988939debc60107261d0bb5ca990f28fd42d53",
+  "size": 8317816,
+  "iv": "oHAP0SwNPSsaxMlT",
+  "key": "nU3z9C/LYCQktVxPltHKX44duscEdqHJweQvHlG5jFs=",
+  "notes": "修線上更新下載失敗與進度條不跑：改 identity 編碼、進度顯示 MB/百分比、連線中斷自動重試並續傳。含播放閃退修正。",
+  "signature": "MEUCIQCHPY9+McIXM4s4ijPqcJK78LRRlMMPKyynVQvgMxJcJAIgKyA42qrw98//nR3BGDG2XeWfGPiKxYL6ydFdX4u0OX0="
 }
