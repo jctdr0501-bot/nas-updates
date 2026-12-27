@@ -1,11 +1,11 @@
 {
-  "version": "1.4.3",
-  "versionCode": 26,
-  "file": "pkg-bf1d2cbe2a210749.enc",
-  "sha256": "bf1d2cbe2a210749a41d0e8cc945d7a6568a2057e46b1b6cad6b1daed7740872",
-  "size": 8317816,
-  "iv": "RTrSPIuMZfcz4goe",
-  "key": "7w4lyLqRALqLljfMTFJsHPQHIpK5GvIFD9qGSyYQIdA=",
-  "notes": "修長按2x移動變快轉、離開播放器還原自動亮度",
-  "signature": "MEUCIHQbT9UHUe14t5hHcK3U9NoMkzWYOz8PAI+8hlSePPO0AiEA9+QfmNvNWdCSdZeyBb6TUg5xxyXJP4ZTJdjjBuxvYF8="
+  "version": "1.4.4",
+  "versionCode": 27,
+  "file": "pkg-16bf424e0fd12390.enc",
+  "sha256": "16bf424e0fd12390cb75d65c775d44cdaa4aa73212525a1c0e55d635c105b1c8",
+  "size": 8321912,
+  "iv": "FD+wWyhmDbD2DFQM",
+  "key": "4yWfiO0IyjRDzPnNXDk6tEZbiU1Y80XnER9Ovv4nhdk=",
+  "notes": "修HyperOS4播放器亮度殘留：授權系統亮度、離開自動還原自動亮度",
+  "signature": "MEUCIQDAl9gqQmDOhm5ou/ZrUWXQKd16GcJkKrUVyz/rBIb2WQIgH3GVvwi9uVV8i94kTaoJUniw1n/F6R7b7eSvez7k+kM="
 }
