@@ -1,11 +1,11 @@
 {
-  "version": "1.4.2",
-  "versionCode": 25,
-  "file": "pkg-93fb3484a8f48c3b.enc",
-  "sha256": "93fb3484a8f48c3bc1a36e2fe0988939debc60107261d0bb5ca990f28fd42d53",
+  "version": "1.4.3",
+  "versionCode": 26,
+  "file": "pkg-bf1d2cbe2a210749.enc",
+  "sha256": "bf1d2cbe2a210749a41d0e8cc945d7a6568a2057e46b1b6cad6b1daed7740872",
   "size": 8317816,
-  "iv": "oHAP0SwNPSsaxMlT",
-  "key": "nU3z9C/LYCQktVxPltHKX44duscEdqHJweQvHlG5jFs=",
-  "notes": "修線上更新下載失敗與進度條不跑：改 identity 編碼、進度顯示 MB/百分比、連線中斷自動重試並續傳。含播放閃退修正。",
-  "signature": "MEUCIQCHPY9+McIXM4s4ijPqcJK78LRRlMMPKyynVQvgMxJcJAIgKyA42qrw98//nR3BGDG2XeWfGPiKxYL6ydFdX4u0OX0="
+  "iv": "RTrSPIuMZfcz4goe",
+  "key": "7w4lyLqRALqLljfMTFJsHPQHIpK5GvIFD9qGSyYQIdA=",
+  "notes": "修長按2x移動變快轉、離開播放器還原自動亮度",
+  "signature": "MEUCIHQbT9UHUe14t5hHcK3U9NoMkzWYOz8PAI+8hlSePPO0AiEA9+QfmNvNWdCSdZeyBb6TUg5xxyXJP4ZTJdjjBuxvYF8="
 }
